@@ -1,0 +1,13 @@
+{
+  "name": "gamedesk-graphrag",
+  "private": true,
+  "workspaces": ["packages/*", "scripts"],
+  "scripts": {
+    "dev:server": "npm run dev -w packages/server",
+    "dev:web": "npm run dev -w packages/web",
+    "build": "npm run build -w packages/shared && npm run build -w packages/server && npm run build -w packages/web",
+    "setup-schema": "node --env-file=.env --import=tsx/esm scripts/setup-schema.ts",
+    "seed": "node --env-file=.env --import=tsx/esm scripts/seed.ts",
+    "backfill-embeddings": "node --env-file=.env --import=tsx/esm scripts/backfill-embeddings.ts"
+  }
+}

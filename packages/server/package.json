@@ -1,0 +1,25 @@
+{
+  "name": "@gamedesk/server",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=../../.env --import=tsx/esm --watch src/index.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "node --env-file=../../.env --import=tsx/esm ../../node_modules/.bin/vitest run",
+    "test:watch": "node --env-file=../../.env --import=tsx/esm ../../node_modules/.bin/vitest"
+  },
+  "dependencies": {
+    "@gamedesk/shared": "*",
+    "@google-cloud/spanner": "^7.0.0",
+    "@google/genai": "^1.0.0",
+    "@hono/node-server": "^1.0.0",
+    "hono": "^4.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vitest": "^3.0.0"
+  }
+}
